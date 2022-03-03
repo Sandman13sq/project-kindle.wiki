@@ -30,4 +30,9 @@ Creating a new tab and locking it helps in setting the inspector variables:
 
 ![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/lock-panel-example.gif)
 
+When the new entity's base is set up, drag its root to the project folder to save it as a prefab for instancing.
+NOTE: When editing an entity's global values be sure to check that you're in **prefab edit** mode.
+
+
+
 ---
