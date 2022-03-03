@@ -9,7 +9,7 @@ Make the script class inherit from the Entity bass class. Save and return to Uni
 
 ![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/2.png)
 ---
-An entity is a collection of objects:  
+An entity functions a collection of objects:  
 **Root** - An empty that is the root object of an entity. The `Entity` script is set here.  
 **Sprite** - An object with the `Sprite Renderer` component.  
 **Hitbox** - An object with some `Collider 2D` component used for damaging the player on contact. Uses the `Hitbox` layer.  
@@ -27,5 +27,7 @@ An entity is a collection of objects:
 - Non-root objects need a `Parent_Entity` component attached with a reference to the Root entity's `Entity` script.
 
 Creating a new tab and locking it helps in setting the inspector variables:
+
 ![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/lock-panel-example.gif)
+
 ---
