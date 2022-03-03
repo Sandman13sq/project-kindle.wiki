@@ -13,8 +13,8 @@ An entity functions as a collection of objects:
 
 **Root** - An empty that is the root object of an entity. The `Entity` script is set here.  
 **Sprite** - An object with the `Sprite Renderer` component.  
-**Hitbox** - An object with some `Collider 2D` component used for damaging the player on contact. Uses the `Hitbox` layer.  
-**Hurtbox** - An object with some `Collider 2D` component used for damaging the entity on contact. Uses the `Hurtbox` layer.  
+**Hitbox** - An object with some `Collider 2D` component used for dealing damage. Uses the `Hitbox` layer.  
+**Hurtbox** - An object with some `Collider 2D` component used for receiving damage. Uses the `Hurtbox` layer.  
 **Collision** - An object with some `Collider 2D` component used for tile/world collisions. Uses the `World` layer.  
 
 - The Sprite, Hitbox, Hurtbox, and Collision objects are all optional.
