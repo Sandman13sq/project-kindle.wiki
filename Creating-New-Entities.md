@@ -1,20 +1,20 @@
 # Entity Structure
 
+## Setup
+
+To start, create an empty object. Add a new script component onto it and name it 'Entity_<something>'.
+- All Entity scripts should contain the prefix "Entity_".  
+
+Make the script class inherit from the Entity bass class. Save and return to Unity to view inspector changes.
+
+![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/2.png)
+---
+An entity is a collection of objects:  
 **Root** - An empty that is the root object of an entity. The `Entity` script is set here.  
 **Sprite** - An object with the `Sprite Renderer` component.  
 **Hitbox** - An object with some `Collider 2D` component used for damaging the player on contact. Uses the `Hitbox` layer.  
 **Hurtbox** - An object with some `Collider 2D` component used for damaging the entity on contact. Uses the `Hurtbox` layer.  
 **Collision** - An object with some `Collider 2D` component used for tile/world collisions. Uses the `World` layer.  
-
-## Setup
-
-To start, create an empty object. Add a new script component onto it and name it 'Entity_<something>'.
-- All Entity scripts should contain the prefix "Entity_".  
-Make the script class inherit from the Entity bass class. Save and return to Unity to view inspector changes.
-
-![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/2.png)
-
-![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/lock-panel-example.gif)
 
 - The Sprite, Hitbox, Hurtbox, and Collision objects are all optional.
   - If present, they must be parented to the Root object and set in the Entity Script's appropriate inspector fields.  Inspector fields can share colliders, but is not recommended.
@@ -26,3 +26,6 @@ Make the script class inherit from the Entity bass class. Save and return to Uni
   - Along with the Collision object, world geometry also uses on the 'World' layer.
 - Non-root objects need a `Parent_Entity` component attached with a reference to the Root entity's `Entity` script.
 
+Creating a new tab and locking it helps in setting the inspector variables:
+![Image](https://github.com/Dreamer13sq/project-kindle/blob/ref-entity-structure/ref/entity-guide/lock-panel-example.gif)
+---
