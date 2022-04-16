@@ -25,7 +25,8 @@ An entity functions as a collection of objects:
   - When moving an individual component, use `transform.localPosition` instead of `transform.position`
 - Objects being separated also allows each object to act in different layers:
   - Along with the Collision object, world geometry also uses on the `World` layer.
-- Non-root objects need a `Parent_Entity` component attached with a reference to the Root entity's `Entity` script.
+- Colliders get a `Parent_Entity` component attached with a reference to the Root entity's `Entity` script in the Awake() function.
+  - The `Parent_Entity` component no longer needs to be set manually.
 
 Creating a new tab and locking it helps in setting the inspector variables:
 
